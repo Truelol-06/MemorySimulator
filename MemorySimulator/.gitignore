@@ -1,0 +1,7 @@
+# Visual Studio / CMake
+.vs/
+out/
+build/
+CMakeUserPresets.json
+*.user
+*.suo
